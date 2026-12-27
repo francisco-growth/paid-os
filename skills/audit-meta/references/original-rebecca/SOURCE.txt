@@ -1,0 +1,2 @@
+Source: https://github.com/thatrebeccarae/claude-marketing/tree/main/skills/facebook-ads (MIT, Rebecca Rae Barton)
+This tool does not read the source files, so only the license sits here: the MIT terms require it next to work built from the source.

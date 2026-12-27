@@ -1,0 +1,2 @@
+Source: https://github.com/coreyhaines31/marketingskills. MIT.
+Used: the weekly scorecard, the data rules and the check order, read from skills/advise-ads/references/ (google-search-playbook.md, reading-google-ads-data.md, operating-check.md). No file copied here.

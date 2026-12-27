@@ -1,0 +1,2 @@
+Source: https://github.com/coreyhaines31/marketingskills/tree/main/skills/ad-creative (MIT, Corey Haines)
+This license covers the files taken from it in this folder's parent, such as meta-creative-formats.md, and for assets/creative-review-template.html. They are adapted: links point to this plugin, and the example brand is made up.

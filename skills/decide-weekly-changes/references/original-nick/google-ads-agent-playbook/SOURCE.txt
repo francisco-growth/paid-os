@@ -1,0 +1,2 @@
+Source: Nick Christensen, google-ads-agent-playbook (MIT), https://github.com/nickyc1/google-ads-agent-playbook (commit d2f96de).
+Copied unchanged: the two playbooks and two templates in this folder.

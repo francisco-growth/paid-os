@@ -1,0 +1,15 @@
+{
+  "name": "paid-os",
+  "version": "0.3.0",
+  "description": "Paid ads method for B2B SaaS, sorted by stage: context, audit, strategy, build, report, optimise. Tools and rules only. Client data never lives here.",
+  "author": { "name": "Francisco" },
+  "keywords": ["paid-ads", "meta-ads", "google-ads", "linkedin-ads", "b2b-saas"],
+  "userConfig": {
+    "private_folder": {
+      "type": "directory",
+      "title": "Your own versions (optional)",
+      "description": "A folder with your own templates. A file with the same path as a built-in one is used instead of it. Leave empty to use the built-in files.",
+      "required": false
+    }
+  }
+}

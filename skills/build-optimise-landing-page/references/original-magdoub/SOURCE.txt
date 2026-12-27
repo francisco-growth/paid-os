@@ -1,0 +1,3 @@
+Unmodified copies. Source: https://github.com/Magdoub/claude-wireframe-skill (MIT, Mahmoud El Magdoub, product leader at Instabug), commit 44a5814 (Mar 1 2026). Copied 2026-12-03 from a clone of the repo, with the repo's LICENSE next to them. Do not edit; build-optimise-landing-page opens the template files while it runs.
+Copied: SKILL.md, wireframe/templates/template.html, base.css, self-reveal.css, wireframe/brain/design-taste.md.
+Used for the format only: black and white browser frame, typeable form, numbered notes under the sketch, a safe option plus one alternative and a pick. Not used: the five options, the codebase research and screenshots step, and the five parallel colour agents (Phase 2). Not copied: the example screenshots in examples/.

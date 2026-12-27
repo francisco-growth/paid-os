@@ -1,0 +1,14 @@
+# Client data never lives in paid-os.
+clients/
+*.xlsx
+*.xls
+
+# Secrets
+.env*
+*.key
+*.pem
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store

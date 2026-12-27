@@ -1,0 +1,4 @@
+Unmodified copies, Nick Christensen, MIT. Do not edit.
+
+- ad-copy.md and voice-rules.md: https://github.com/nickyc1/ship-icp-ads-automate-monitoring, folder icp-dashboard (skills/ad-copy/SKILL.md and voice/voice-rules.md), commit 07712e0. License: LICENSE in this folder. The adapted ad-copy.md is one folder up: it also reads the campaign plan and prints the concept of each ad.
+- ad-creative/platform-character-limits.md and ad-creative/meta-bulk-output.csv: https://github.com/nickyc1/ad-creative (references/ and templates/). License: ad-creative/LICENSE. They are the source of ../ad-formats.md.

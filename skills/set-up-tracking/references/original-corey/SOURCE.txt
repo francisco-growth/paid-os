@@ -1,0 +1,2 @@
+Source: https://github.com/coreyhaines31/marketingskills/tree/main/skills/conversion-tracking (MIT, Corey Haines)
+This tool does not read the source files, so only the license sits here: the MIT terms require it next to work built from the source.

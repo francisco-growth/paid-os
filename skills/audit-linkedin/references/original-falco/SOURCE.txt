@@ -1,0 +1,3 @@
+Unmodified copy. Source: https://github.com/ivangfalco/ads-skills/tree/main/.claude/skills/linkedin-ads (MIT + Commons Clause, Ivan Falco), commit 558c4db. Copied 2026-11-23, with the repo's LICENSE next to it. Do not edit; audit-linkedin opens the audit checklist, benchmarks, audience sizing and bidding files while it runs.
+
+Commons Clause: the license does not grant the right to sell the software, or a product or service whose value comes entirely or substantially from it (consulting or support on it included). While this folder sits in paid-os, paid-os is never sold, and no paid service is built mainly on it.

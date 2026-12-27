@@ -1,0 +1,1 @@
+Unmodified copies. Source: https://github.com/nickyc1/ship-icp-ads-automate-monitoring, folder icp-dashboard (skills/icp-synthesis/SKILL.md and voice/voice-rules.md), Nick Christensen, MIT. Copied from commit 07712e0.

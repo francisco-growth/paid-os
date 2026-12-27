@@ -1,0 +1,2 @@
+Source: https://github.com/coreyhaines31/marketingskills. MIT.
+Used: paid-ads/references/operating-check.md (commit 820ad2c) and meta-decision-system.md (main, fetched 2026-10-09), both copied unmodified into skills/advise-ads/references/. Section 5 of skills/attribution: ideas only, not copied.

@@ -1,0 +1,12 @@
+{
+  "name": "francisco-growth",
+  "description": "Paid ads tools for B2B SaaS, by Francisco.",
+  "owner": { "name": "Francisco" },
+  "plugins": [
+    {
+      "name": "paid-os",
+      "source": "./",
+      "description": "A method for running paid ads for B2B SaaS on Meta, Google Search and LinkedIn, one tool per job."
+    }
+  ]
+}

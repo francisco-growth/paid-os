@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<!-- design-document: a neutral look and the shapes. Copy it, keep only the shapes the content needs, delete this comment. For another look, change the :root block.
+     Report pattern (topic headings, bold conclusion, coloured numbers) after Nick Christensen's paid-channel-recap, MIT, https://github.com/nickyc1/paid-channel-recap -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Document title</title>
+<style>
+  :root {
+    color-scheme:light;
+    --paper:#ffffff; --card:#ffffff; --ink:#1a1a1a; --body:#4a4a4a; --soft:#666666; --quiet:#cccccc; --line:#dddddd; --rule:#bbbbbb;
+    --good:#2e7d32; --good-tint:#e3f1e4; --watch:#a86400; --watch-tint:#fbedd0; --bad:#c62828; --bad-tint:#fae0e0; --even:#808080; --even-tint:#eeeeee;
+    --sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans);font-feature-settings:"lnum"}
+  main{max-width:860px;margin:0 auto;padding:32px 16px 48px}
+  b,.num{color:var(--ink);font-weight:600} .up{color:var(--good)} .down{color:var(--bad)}
+  ul,ol{list-style:none}
+
+  /* Title and headings */
+  .what{color:var(--soft);font-size:14px}
+  h1{font-size:28px;line-height:1.25;font-weight:700;margin-top:12px;text-wrap:balance}
+  section{margin-top:40px;border-top:1px solid var(--rule);padding-top:28px}
+  h2{font-size:22px;line-height:1.3;font-weight:700;text-wrap:balance}
+  .take{margin-top:8px;font-size:18px;line-height:1.45;font-weight:600;text-wrap:pretty}
+  .lead{margin-top:6px;color:var(--body);max-width:74ch;text-wrap:pretty}
+  h3{font-size:17px;line-height:1.35;font-weight:700}
+  .note{font-size:14px;color:var(--soft);margin-top:12px;max-width:88ch;text-wrap:pretty}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:20px;margin-top:16px}
+  .fill{border-bottom:1px dashed var(--watch);font-weight:600}
+
+  /* Status label: a dot and words */
+  .st{display:inline-flex;align-items:center;gap:6px;border-radius:3px;padding:2px 8px;font-size:14px;font-weight:600;color:var(--ink);white-space:nowrap;background:var(--even-tint)}
+  .st::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--even)}
+  .st.good{background:var(--good-tint)} .st.good::before{background:var(--good)}
+  .st.watch{background:var(--watch-tint)} .st.watch::before{background:var(--watch)}
+  .st.bad{background:var(--bad-tint)} .st.bad::before{background:var(--bad)}
+
+  /* Summary */
+  .sum{margin-top:24px;border-color:var(--rule)} .sum .top{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+  .verdict{font-size:18px;line-height:1.45;font-weight:600;margin-top:10px;text-wrap:pretty}
+  .sum .why{font-weight:600;margin-top:16px} .sum ul{list-style:disc;padding-left:20px;margin-top:6px;color:var(--body)} .sum li{padding:2px 0;text-wrap:pretty}
+  .sum .need{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+
+  /* Side-by-side cards, also the frame of the scorecards */
+  .pair{display:grid;gap:16px;margin-top:16px} .pair .card{margin:0} .pair .card>p{margin-top:8px;color:var(--body)}
+
+  /* Scorecards */
+  .kpi{border-top:1px solid var(--line);padding:14px 0} h3+.kpi{margin-top:12px} .kpi:last-child{padding-bottom:0}
+  .kpi .name{font-weight:500}
+  .kpi .val{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;margin-top:4px}
+  .kpi .val b{font-size:20px} .kpi em{font-style:normal;font-weight:400;font-size:16px;color:var(--soft)}
+  .kpi small{display:block;font-size:14px;color:var(--soft);margin-top:4px}
+
+  /* Table. On a phone each row becomes a block: give every cell but the first a data-l with its column name */
+  table{width:100%;border-collapse:collapse}
+  th{font-size:14px;font-weight:600;color:var(--soft);text-align:left;padding:0 12px 8px 0}
+  td{padding:12px 12px 12px 0;border-top:1px solid var(--line);vertical-align:middle} th:last-child,td:last-child{padding-right:0}
+  tbody tr:last-child td{padding-bottom:0} .r{text-align:right;font-variant-numeric:tabular-nums}
+  td.first b{display:block} td.first .st{margin-top:5px}
+  .fit{display:flex;align-items:center;gap:10px} .fit b{white-space:nowrap;width:78px;text-align:right} .fit small{font-size:14px;font-weight:400;color:var(--soft)}
+  .track{position:relative;flex:1;height:12px} .bar{height:12px;background:var(--quiet)} .bar.good{background:var(--good)}
+  .track i{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+
+  /* Split bar: parts of one whole */
+  .split{display:flex;gap:2px;height:36px;overflow:hidden}
+  .split span{display:flex;align-items:center;padding-left:10px;font-weight:600;white-space:nowrap;overflow:hidden}
+  .split .bad{background:var(--bad-tint)} .split .good{background:var(--good-tint)} .split .even{background:var(--even-tint)}
+  .legend{display:grid;margin-top:12px} .legend li{display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:center;padding:10px 0;border-top:1px solid var(--line)} .legend li:first-child{border-top:0} .legend li:last-child{padding-bottom:0}
+  .legend span:first-child{font-weight:600} .legend small{font-size:16px;font-weight:400;color:var(--soft)}
+
+  /* Status rows, amount rows, verb rows: open rows on the page, no card */
+  .rows{margin-top:16px;border-top:1px solid var(--line)}
+  .rows li{display:grid;gap:4px 24px;padding:14px 0;border-bottom:1px solid var(--line)} .rows p{color:var(--body)}
+  .rows .st{justify-self:start} .key{font-size:17px;line-height:1.4;font-weight:700}
+
+  /* Steps in time order */
+  .steps{display:grid;gap:20px;margin-top:20px} .steps li{border-top:2px solid var(--ink);padding-top:12px}
+  .steps li>p{color:var(--soft);margin-top:2px} .steps ul{margin-top:10px} .steps ul li{border:0;padding:8px 0;color:var(--body);border-top:1px solid var(--line)}
+
+  /* Questions for the reader */
+  .ask{counter-reset:q;display:grid;gap:0 32px;margin-top:12px} .ask li{counter-increment:q;display:grid;grid-template-columns:28px 1fr;padding:10px 0;border-top:1px solid var(--line)}
+  .ask li::before{content:counter(q);font-weight:700}
+
+  .lesson{border-left:3px solid var(--ink);padding-left:14px;font-size:18px;margin-top:24px;max-width:40em;text-wrap:pretty}
+
+  @media (max-width:699px){
+    table,tbody,td{display:block} thead{position:absolute;left:-9999px}
+    tr{border-top:1px solid var(--line);padding:12px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px} tbody tr:first-child{border:0;padding-top:0} tbody tr:last-child{padding-bottom:0}
+    td,tbody tr:last-child td{border:0;padding:0} .first,.wide{grid-column:1/-1} .r{text-align:left}
+    td[data-l]::before{content:attr(data-l);display:block;font-size:13px;font-weight:400;color:var(--soft)}
+  }
+  @media (min-width:700px),print{
+    h1{font-size:34px} h2{font-size:24px}
+    .pair,.ask{grid-template-columns:1fr 1fr}
+    .wide{width:34%;padding-right:20px} .first{width:29%}
+    .rows li{grid-template-columns:var(--key,180px) 1fr;align-items:baseline} .rows.three li{grid-template-columns:var(--key,180px) 1fr auto} .rows.three .st{justify-self:end}
+    .steps{grid-template-columns:repeat(3,1fr)}
+  }
+  @media (min-width:700px){main{padding:56px 32px 64px}}
+  @page{size:A4;margin:14mm 0}
+  @media print{
+    body{font-size:13px} main{max-width:none;padding:0 15mm} h1{font-size:28px} h2{font-size:20px} h3,.key{font-size:15px}
+    .st,.kpi small,.kpi em,.legend small,th,.note,.fit small{font-size:11.5px} .verdict,.take{font-size:15px} .kpi .val b{font-size:17px} .lesson{font-size:15px;margin-top:18px}
+    section{margin-top:22px;padding-top:18px} .card{padding:16px 18px;margin-top:12px} .pair{margin-top:12px} .pair .card{margin:0} .sum{margin-top:18px} .kpi{padding:10px 0} td{padding:9px 12px 9px 0} .rows li{padding:10px 0}
+    .card,.rows li,.steps,tr,.lesson,.ask li{break-inside:avoid} h2,.take,.lead{break-after:avoid}
+  }
+</style>
+</head>
+<body>
+<main>
+  <p class="what"><b>Subject</b> - what this is, for whom, dates</p>
+  <h1>The conclusion of the whole document</h1>
+
+  <!-- Summary. Always, in this order: good or bad, what to do, why, the question. The label only when the document judges something -->
+  <div class="card sum">
+    <div class="top"><h3>Summary</h3><span class="st bad">Underperformed</span></div>
+    <p class="verdict">Good or bad, in one plain sentence, with the target in words.</p>
+    <p class="verdict">What to do now. The main recommendation, in one sentence.</p>
+    <p class="why">Why</p>
+    <ul>
+      <li>A reason that supports the recommendation, with its number.</li>
+      <li>A second reason.</li>
+      <li>A third, or a doubt that changes the decision.</li>
+    </ul>
+    <p class="need"><b>We need from you:</b> one question. Delete this line when there is none.</p>
+  </div>
+
+  <!-- Scorecards: results against a target -->
+  <section>
+    <h2>Results against target</h2>
+    <p class="take">The conclusion in one sentence.</p>
+    <p class="lead">What the reader needs to know before the numbers.</p>
+    <div class="pair">
+      <div class="card"><h3>How many we got</h3>
+        <div class="kpi"><p class="name">Measure</p><div class="val"><b>14 <em>of 18 planned</em></b><span class="st bad">22% below target</span></div><small>One line of context</small></div>
+        <div class="kpi"><p class="name">Measure</p><div class="val"><b>81 <em>of about 109</em></b><span class="st watch">Too early to say</span></div></div>
+      </div>
+      <div class="card"><h3>What each one cost</h3>
+        <div class="kpi"><p class="name">Measure</p><div class="val"><b>EUR 640 <em>target 770</em></b><span class="st good">17% cheaper</span></div></div>
+      </div>
+    </div>
+    <p class="note"><b>Source or caveat:</b> small print goes here.</p>
+  </section>
+
+  <!-- Table: items compared on several numbers. The bar and the black line (a reference value, left:54%) are optional -->
+  <section>
+    <h2>Which ads worked</h2>
+    <p class="take">The conclusion in one sentence.</p>
+    <div class="card"><table>
+      <thead><tr><th>Item</th><th>Share that fits</th><th class="r">Count</th><th class="r">Cost</th></tr></thead>
+      <tbody>
+        <tr><td class="first"><b>Best one</b><span class="st good">Best fit</span></td><td class="wide"><div class="fit"><div class="track"><div class="bar good" style="width:76%"></div><i style="left:54%"></i></div><b class="up">76% <small>of 17</small></b></div></td><td class="r" data-l="Count">4</td><td class="r num" data-l="Cost">950</td></tr>
+        <tr><td class="first"><b>Weakest one</b><span class="st bad">Weakest</span></td><td class="wide"><div class="fit"><div class="track"><div class="bar" style="width:55%"></div><i style="left:54%"></i></div><b>55% <small>of 22</small></b></div></td><td class="r" data-l="Count">3</td><td class="r num down" data-l="Cost">1,320</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <!-- Split bar: parts of one whole. Widths are the shares; a part under about 12% carries no text -->
+  <section>
+    <h2>What the total is made of</h2>
+    <p class="take">The conclusion in one sentence.</p>
+    <div class="card">
+      <div class="split"><span class="bad" style="width:72%">72%</span><span class="good" style="width:17%">17%</span><span class="good" style="width:11%"></span></div>
+      <ul class="legend"><li><span>First part <small>435</small></span><span class="st bad">Not a lead</span></li><li><span>Second part <small>104</small></span><span class="st good">Lead</span></li><li><span>Third part <small>66</small></span><span class="st good">Lead</span></li></ul>
+    </div>
+  </section>
+
+  <!-- Side-by-side cards: things that compete or contrast -->
+  <section>
+    <h2>Why it happened</h2>
+    <p class="take">The conclusion in one sentence.</p>
+    <div class="pair">
+      <div class="card"><h3>First cause</h3><p><b>Points to it:</b> the evidence.</p><p><b>To confirm:</b> the check.</p></div>
+      <div class="card"><h3>Second cause</h3><p><b>Points to it:</b> the evidence.</p><p><b>To confirm:</b> the check.</p></div>
+    </div>
+    <p class="lesson">The one thing to remember. Once per page.</p>
+  </section>
+
+  <!-- Status rows: areas or checks, each with a status -->
+  <section>
+    <h2>How each area did</h2>
+    <p class="take">The conclusion in one sentence.</p>
+    <ul class="rows three"><li><span class="key">Tracking</span><p>What drives the status.</p><span class="st bad">Needs fixing</span></li><li><span class="key">Pages</span><p>What drives the status.</p><span class="st watch">Watch</span></li></ul>
+  </section>
+
+  <!-- Verb rows: actions of different kinds. Amount rows are the same, with the amount as .key -->
+  <section>
+    <h2>What to do next</h2>
+    <p class="take">The conclusion in one sentence.</p>
+    <ul class="rows"><li><span class="key">Keep</span><p><b>What.</b> Why.</p></li><li><span class="key">Replace</span><p><b>What.</b> Why.</p></li></ul>
+  </section>
+
+  <!-- Steps: things in time order, 2 to 4 -->
+  <section>
+    <h2>The plan, in order</h2>
+    <p class="take">The conclusion in one sentence.</p>
+    <ol class="steps"><li><h3>Now</h3><p>Aim</p><ul><li>Action</li><li>Action</li></ul></li><li><h3>Next 30 days</h3><p>Aim</p><ul><li>Action</li></ul></li><li><h3>Later</h3><p>Aim</p><ul><li>Action</li></ul></li></ol>
+  </section>
+
+  <!-- Questions for the reader -->
+  <section>
+    <h2>Questions for you</h2>
+    <ol class="ask"><li>First question?</li><li>Second question?</li></ol>
+  </section>
+</main>
+</body>
+</html>

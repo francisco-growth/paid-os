@@ -1,0 +1,2 @@
+Source: https://github.com/nickyc1/weekly-ops-review (commit 613eeac), fetched 2026-10-30. MIT.
+Used: the shape of the one-page review. No file copied.

@@ -1,0 +1,1 @@
+Source: https://github.com/nickyc1/weekly-ops-review (commit 613eeac), fetched 2026-10-30. MIT, unmodified.

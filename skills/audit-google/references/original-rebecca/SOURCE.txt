@@ -1,0 +1,1 @@
+Unmodified copy. Source: https://github.com/thatrebeccarae/claude-marketing/tree/main/skills/google-ads (MIT, Rebecca Rae Barton), commit a8a63ec. Copied 2026-11-18. Do not edit; audit-google uses only the checks Google's exports can judge (see ../../SKILL.md).

@@ -1,0 +1,2 @@
+Source: https://github.com/coreyhaines31/marketingskills. MIT.
+Used: the check order and the one-call decision, read from skills/advise-ads/references/operating-check.md. No file copied here.

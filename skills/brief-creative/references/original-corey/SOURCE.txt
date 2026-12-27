@@ -1,0 +1,2 @@
+Source: https://github.com/coreyhaines31/marketingskills, the ads skill, references/meta-decision-system.md (MIT, Corey Haines)
+This license covers the tired-ad rule in ../creative-brief-template.md, reworded from that file. Corey's file says it is adapted in part from Ivan Falco's ads-skills (https://github.com/ivangfalco/ads-skills).

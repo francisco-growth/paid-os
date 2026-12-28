@@ -45,7 +45,7 @@ Now you can see which campaigns bring people who get further and fit better, eve
 The numbers are invented. The full method, with its sources, is in the [signals playbook](playbooks/signals.md).
 
 ## Install
-You need [Claude Code](https://code.claude.com/docs) and Python 3. Run this in your terminal:
+You need [Claude Code](https://code.claude.com/docs), Git and Python 3. Run this in your terminal:
 
 ```bash
 claude plugin install paid-os --marketplace francisco-growth/paid-os

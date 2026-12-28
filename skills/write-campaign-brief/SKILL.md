@@ -53,7 +53,7 @@ Private folder: `${user_config.private_folder}`
 - One line in the client's `log.md` at the end.
 
 ## Sources
-- Francisco's own pages: campaign plan, campaign-level measurement, strategy, Google strategy.
+- My own method: campaign plan, campaign-level measurement, strategy, Google strategy.
 - Corey Haines, marketingskills (MIT): Google intent ladder, structure and bidding by volume.
 - Ivan Falco, ads-skills (MIT + Commons Clause): LinkedIn audience, budget, bidding and launch rules.
 - LinkedIn's own help pages: objectives, goals and audience sizes, listed in `references/linkedin-execution.md`.

@@ -185,6 +185,8 @@ When you switch the plugin on, it asks for an optional folder with your own temp
 
 A file at the same path as a built-in one is used instead of it. For example, `<your folder>/skills/write-campaign-brief/references/brief-template.md` replaces the brief template, and `<your folder>/skills/design-document/template.html` gives your pages your own look. For build-brand-brain, write `<your folder>/skills/build-brand-brain/own-method.md`. For audit-google, `<your folder>/skills/audit-google/references/benchmarks.md` adds a table with your own benchmarks. It never changes a result. start-paid-work opens your `<your folder>/playbooks/paid-strategy-one-pager.md` before the built-in one. For the other playbook pages, name your file when you ask.
 
+If you installed from the terminal and it did not ask, run `claude`, type `/plugin`, open the Installed tab, select paid-os and choose Configure options. Pick your folder there, then start a new session.
+
 ## Sources
 Work copied whole sits untouched in `references/original-<author>/`, with its license next to it.
 

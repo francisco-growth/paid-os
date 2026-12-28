@@ -58,6 +58,6 @@ The settings every report script shares, as `- key: value` lines so the scripts 
 
 ## Rules
 - Facts only. Do not invent numbers, customers or quotes.
-- Keep each file to one page. Long context files stop being read.
+- No length limit, but try to keep each file short: one line per fact. When one topic gets very detailed (brand, customer language, research), move it to its own file in the client folder and link it from context.md.
 - Every channel file uses the template's six sections, in order, even when one says "unknown".
 - Update the file when a skill output reveals a wrong assumption.

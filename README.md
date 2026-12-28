@@ -1,6 +1,6 @@
 # paid-os: paid ads for B2B SaaS
 
-A free Claude Code plugin for running Meta, LinkedIn and Google Ads (Search only). It has 22 skills, one per job, from the first account audit to the weekly changes.
+A free Claude Code plugin for running Meta, LinkedIn and Google Ads (Search only). It has 23 skills, one per job, from the first account audit to the weekly changes.
 
 It does the slow part, such as reading exports, comparing weeks and writing briefs, so you can spend your time on decisions.
 
@@ -20,6 +20,8 @@ You need to know paid ads. It prepares the work, and you make the decisions.
 | 4. Build | What do we launch? | brief-creative, build-write-creative, build-campaign, build-optimise-landing-page |
 | 5. Report | What happened, and why? | report-meta, report-google, report-linkedin, analyse-creative, design-document |
 | 6. Optimise | What do we change this week? | decide-weekly-changes, close-campaign |
+
+advise-ads works across the stages, for strategy, targeting, bidding and budget questions.
 
 Not sure which one you need? Describe the job in your own words, and start-paid-work picks the skill.
 
@@ -154,6 +156,7 @@ What to change this week, and what each finished campaign taught us.
 
 | Tool | Use when | You get |
 |---|---|---|
+| advise-ads | You have a question about strategy, targeting, bidding, budget, or whether to stop or scale something | An answer from Corey Haines' playbooks, with his thresholds as starting points and our Meta rules on top |
 | start-paid-work | You name a paid job in plain words, or don't know which tool to use | Where things stand in three lines, then the right tool with the client's files loaded |
 
 `glossary.md` holds one name per thing. Every tool reads it.
@@ -185,11 +188,12 @@ A file at the same path as a built-in one is used instead of it. For example, `<
 ## Sources
 Work copied whole sits untouched in `references/original-<author>/`, with its license next to it.
 
-- Corey Haines, [marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT): copy, form, CRO and testing files in build-optimise-landing-page, set-up-tracking, the Google Search playbook and ad format, the audit guardrails, how to read Google Ads data (also report-google, with the weekly scorecard and the check order), the Meta creative formats and the other reference files of build-write-creative, the tired-ad rule in brief-creative and analyse-creative (he adapted it in part from Ivan Falco), parts of update-client-context, build-brand-brain and build-campaign, the check order and the Meta decision system behind report-meta (which he adapted in part from Ivan Falco), the check order behind report-linkedin, bid steps and match types in decide-weekly-changes, and part of "When to act" in the strategy one-pager.
+- Corey Haines, [marketingskills](https://github.com/coreyhaines31/marketingskills) (MIT): advise-ads (his `ads` and `attribution` skills, with links pointed at paid-os tools), copy, form, CRO and testing files in build-optimise-landing-page, set-up-tracking, the Google Search playbook and ad format, the audit guardrails, how to read Google Ads data (also report-google, with the weekly scorecard and the check order), the Meta creative formats and the other reference files of build-write-creative, the tired-ad rule in brief-creative and analyse-creative (he adapted it in part from Ivan Falco), parts of update-client-context, build-brand-brain and build-campaign, the check order and the Meta decision system behind report-meta (which he adapted in part from Ivan Falco), the check order behind report-linkedin, bid steps and match types in decide-weekly-changes, and part of "When to act" in the strategy one-pager.
 - Nick Christensen, [paid-ads-context](https://github.com/nickyc1/paid-ads-context) and [ship-icp-ads-automate-monitoring](https://github.com/nickyc1/ship-icp-ads-automate-monitoring) (MIT): parts of update-client-context, build-brand-brain and build-campaign. His [ad-creative](https://github.com/nickyc1/ad-creative) (MIT): character limits, the Meta upload columns and the five lines above an ad in build-write-creative. His [google-ads-manager](https://github.com/nickyc1/google-ads-manager) and [google-ads-agent-playbook](https://github.com/nickyc1/google-ads-agent-playbook) (MIT): mine-search-terms. His [weekly-ops-review](https://github.com/nickyc1/weekly-ops-review) (MIT): the one-page shape of report-meta, report-google and report-linkedin. His [google-ads-agent-playbook](https://github.com/nickyc1/google-ads-agent-playbook) also leads decide-weekly-changes. His [paid-channel-recap](https://github.com/nickyc1/paid-channel-recap) (MIT), with weekly-ops-review: the report pattern in design-document.
 - Rebecca Rae Barton, [claude-marketing](https://github.com/thatrebeccarae/claude-marketing) (MIT): audit-meta, the Meta fatigue numbers in analyse-creative, scan-competitor-ads, the brand split and the ad and page quality checks in audit-google, and the waste rule in mine-search-terms.
+- Credited inside advise-ads, in Corey's own files: [claude-ads](https://github.com/AgriciDaniel/claude-ads) by Daniel Agrici (MIT), Ivan Falco, Marek Dąbrowski, Dara Denney and ECHELONN.
 - Learned from: Silvio Perez, [AdConversion](https://www.adconversion.com), for audit-google and report-google. Nothing from his audit is reproduced here.
-- Ivan Falco, [ads-skills](https://github.com/ivangfalco/ads-skills) (MIT + Commons Clause): the LinkedIn rules, audit-linkedin, report-linkedin's weekly checks and penetration, the LinkedIn part of decide-weekly-changes, the LinkedIn fatigue rule in analyse-creative, the LinkedIn part of build-campaign, the LinkedIn checks in close-campaign and one sign to add money in the strategy one-pager, and `playbooks/conversation-ads.md`. The Commons Clause means nobody may sell this, or a service built mainly on it.
+- Ivan Falco, [ads-skills](https://github.com/ivangfalco/ads-skills) (MIT + Commons Clause): the LinkedIn rules, audit-linkedin, report-linkedin's weekly checks and penetration, the LinkedIn part of decide-weekly-changes, the LinkedIn fatigue rule in analyse-creative, the LinkedIn part of build-campaign, the LinkedIn checks in close-campaign and one sign to add money in the strategy one-pager, and `playbooks/conversation-ads.md`. Several of Corey's playbooks in advise-ads are adapted from him too. The Commons Clause means nobody may sell this, or a service built mainly on it.
 - Fiera, [google-ads-rules](https://fiera.digital) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)): the Google setup traps in `playbooks/signals.md`, translated and shortened.
 - Anthropic, frontend-design and design-critique (Apache-2.0): build-optimise-landing-page.
 - [mardab96 landing-pages-claude-skills](https://github.com/mardab96/landing-pages-claude-skills) (MIT, AdLume): message match, objection map and form check.
@@ -204,6 +208,7 @@ My own parts are MIT, as said at the top. Work by other people keeps its own lic
 - **Copied folders** (`references/original-<author>/`) and files credited to someone else: the license named in Sources, next to the copy.
 - **Ivan Falco's work and the parts built on it** (MIT + Commons Clause): nobody may sell these, or a service built mainly on them. [His license](skills/audit-linkedin/references/original-falco/LICENSE) covers:
   - `playbooks/conversation-ads.md`
+  - in `skills/advise-ads/references/`: `abm-playbook.md`, `b2b-paid-playbook.md`, `google-search-playbook.md`, `linkedin-b2b-playbook.md` and `meta-decision-system.md`, and their copies in `original-corey/`
   - `skills/audit-linkedin/` and `skills/report-linkedin/`
   - `skills/write-campaign-brief/references/linkedin.md` and `linkedin-execution.md`
   - `skills/build-campaign/scripts/linkedin_build.py` and the LinkedIn parts of `skills/build-campaign/SKILL.md`

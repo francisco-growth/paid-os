@@ -1,0 +1,2 @@
+Source: https://github.com/coreyhaines31/marketingskills (main), fetched 2026-10-09. Unmodified.
+operating-check.md added Oct 30 2026 from the same repo (commit 820ad2c). Unmodified.

@@ -1,6 +1,6 @@
 # What goes in the plan, what stays out
 
-Source: Francisco's own client work and common agency practice. It is a working order, not a researched rule.
+It is a working order, not a researched rule.
 
 The 90-day plan is the proposal. The fee is not in it: agree the plan first, then put the fee and the terms in the contract, sized to the agreed scope.
 

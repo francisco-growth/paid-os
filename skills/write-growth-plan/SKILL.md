@@ -49,6 +49,3 @@ Fix every "wrong" and "no evidence" it returns. When no file settles a number, t
 3. Offer the page in one line: "Want it as a page for the client? (design-document)". Make or publish no page before a yes; if nobody can answer, there is no yes.
 
 Sending it is the user's step.
-
-## Sources
-- Francisco's own pages and client work: the goal table with two views, one block per month, the order of the sections.
